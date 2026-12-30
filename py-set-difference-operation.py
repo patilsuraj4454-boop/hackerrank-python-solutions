@@ -1,0 +1,5 @@
+# Set .difference()
+# https://www.hackerrank.com/challenges/py-set-difference-operation/problem
+# Score: 10/10
+
+input();a=set(input().split());input();print(len(a-set(input().split())))
